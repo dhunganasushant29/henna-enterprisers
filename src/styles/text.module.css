@@ -1,26 +1,27 @@
 /* Shared type styles. Components use them with `composes: x from "@/styles/text.module.css"`. */
 .display {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(2.75rem, 6vw, 5rem);
-  font-weight: 450;
-  line-height: 1.02;
-  letter-spacing: -0.025em;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.03em;
 }
 .h1 {
-  font-family: var(--font-serif);
-  font-size: clamp(2.4rem, 5vw, 4rem);
-  font-weight: 450;
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 5.6vw, 4.75rem);
+  font-weight: 500;
   line-height: 1.05;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
 }
 .h2 {
-  font-family: var(--font-serif);
-  font-size: clamp(1.9rem, 3.4vw, 2.75rem);
-  font-weight: 450;
-  line-height: 1.1;
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4.4vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
 }
 .h3 {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(1.35rem, 2vw, 1.6rem);
   font-weight: 500;
   line-height: 1.2;
@@ -36,7 +37,7 @@
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--color-brand);
+  color: var(--color-accent);
 }
 /* Small uppercase caption in grey (for field names, card headings) */
 .caption {
@@ -53,7 +54,7 @@
 .bodyLarge {
   font-size: 1.125rem;
   line-height: 1.65;
-  color: rgb(21 24 31 / 0.85);
+  color: rgb(17 17 20 / 0.85);
 }
 /* Text link with an animated underline */
 .underline {

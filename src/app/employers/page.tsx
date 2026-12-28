@@ -1,5 +1,5 @@
 import { Mail } from "lucide-react";
-import { CtaBand, Faq, HeroTicket, PageHero, ProcessJourney } from "@/components/sections";
+import { CtaBand, Faq, HeroTicket, PageHero, ProcessSteps } from "@/components/sections";
 import { ButtonLink, Section, SectionHeader } from "@/components/ui";
 import { employerDocuments, employerFaqs, hiringSteps } from "@/data";
 import { pageMetadata } from "@/lib/seo";
@@ -90,16 +90,13 @@ export default function EmployersPage() {
       </Section>
 
       <Section tone="sand">
-        <ProcessJourney
-          steps={hiringSteps}
-          header={
-            <SectionHeader
-              label="Hiring steps"
-              title="How hiring works, step by step."
-              intro="This is the official way to hire workers from Nepal. We help you at every step."
-            />
-          }
+        <SectionHeader
+          title="How hiring works, step by step."
+          intro="This is the official way to hire workers from Nepal. We help you at every step."
         />
+        <div className={styles.steps}>
+          <ProcessSteps steps={hiringSteps} />
+        </div>
       </Section>
 
       <Section>
@@ -107,7 +104,6 @@ export default function EmployersPage() {
           <div className={styles.side}>
             <div className={styles.sticky}>
               <SectionHeader
-                label="Documentation"
                 title="Papers we need from you."
                 intro="Nepal's law asks for these papers before workers can be approved. We give you sample forms and help you fill each one."
               />
@@ -139,7 +135,7 @@ export default function EmployersPage() {
       <Section tone="white" bordered>
         <div className={styles.split}>
           <div className={styles.side}>
-            <SectionHeader label="Questions" title="Common questions." />
+            <SectionHeader title="Common questions." />
           </div>
           <div className={styles.main}>
             <Faq items={employerFaqs} />

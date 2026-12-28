@@ -54,16 +54,16 @@
 }
 .tab[aria-selected="true"] {
   border-color: var(--color-ink);
-  background: var(--color-ink);
+  background: var(--color-raised);
   color: white;
 }
 .num {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-weight: 400;
-  color: var(--color-brand);
+  color: var(--color-accent);
 }
 .title {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-weight: 450;
 }
 .summary {
@@ -87,7 +87,7 @@
   }
   .tab[aria-selected="true"] {
     border-color: var(--color-line);
-    background: white;
+    background: var(--color-surface);
     color: var(--color-ink);
   }
   /* Brand rule on the active tab */
@@ -148,7 +148,7 @@
       color 0.3s;
   }
   .tab[aria-selected="true"] .chevron {
-    color: var(--color-brand);
+    color: var(--color-accent);
     transform: translateX(4px);
   }
 }
@@ -179,9 +179,9 @@
   position: relative;
   overflow: hidden;
   border-radius: var(--radius-md);
-  background: var(--color-ink);
+  background: var(--color-raised);
   color: white;
-  box-shadow: 0 40px 80px -48px rgb(21 24 31 / 0.6);
+  box-shadow: 0 40px 80px -48px rgb(0 0 0 / 0.6);
 }
 .panel[hidden] {
   display: none;
@@ -224,7 +224,7 @@
 
 .panelTitle {
   margin-top: 1rem;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(2rem, 3.4vw, 2.75rem);
   font-weight: 450;
   line-height: 1.08;
@@ -282,7 +282,7 @@
   justify-content: center;
   border: 1px solid rgb(255 255 255 / 0.25);
   border-radius: 9999px;
-  background: var(--color-ink);
+  background: var(--color-raised);
   font-size: 0.75rem;
   font-weight: 600;
 }
@@ -321,7 +321,7 @@
 }
 
 .helpTitle {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.25rem;
 }
 .helpBody {
@@ -336,7 +336,7 @@
   gap: 0.5rem;
   margin-top: 1rem;
   font-weight: 600;
-  color: var(--color-brand);
+  color: var(--color-accent);
 }
 .underline {
   composes: underline from "@/styles/text.module.css";
@@ -391,7 +391,7 @@
   gap: 0.5rem;
   padding: 0.75rem 1.5rem;
   border-radius: 999px;
-  background: white;
+  background: var(--color-surface);
   font-size: 0.9375rem;
   font-weight: 600;
   color: var(--color-ink);

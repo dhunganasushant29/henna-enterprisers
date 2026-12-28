@@ -2,11 +2,14 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: var(--color-ink);
+  margin: var(--panel-gap);
+  border-radius: var(--radius-panel);
+  background: var(--color-raised);
   color: white;
 }
 /* Soft light falling from the top right, behind the map */
 .light {
+  display: none;
   position: absolute;
   top: -20%;
   right: -10%;
@@ -17,8 +20,8 @@
   pointer-events: none;
 }
 .title em {
-  font-style: italic;
-  color: #ff8a8f;
+  font-style: normal;
+  color: var(--color-on-dark-accent);
 }
 @media (prefers-reduced-motion: no-preference) {
   .rise {
@@ -36,7 +39,7 @@
 .title {
   composes: display from "@/styles/text.module.css";
   margin-top: 1.5rem;
-  font-size: clamp(2.75rem, 4.9vw, 4.4rem);
+  font-size: clamp(2.4rem, 4.2vw, 3.75rem);
 }
 
 /* Globe column; the canvas inside overflows slightly so the globe is never cut off square */
@@ -184,7 +187,7 @@
     padding-bottom: 5rem;
   }
   .intro {
-    font-size: 1.25rem;
+    font-size: 1.125rem;
   }
   .facts {
     margin-top: 5rem;

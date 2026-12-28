@@ -78,7 +78,6 @@ export default function JobSeekersPage() {
 
       <Section defer={false}>
         <SectionHeader
-          label="Step by step"
           title="From our office to your new job."
           intro="This is what happens, step by step, so you always know what comes next."
         />
@@ -88,7 +87,7 @@ export default function JobSeekersPage() {
       <Section tone="white" bordered>
         <div className={styles.papers}>
           <div>
-            <SectionHeader label="What to bring" title="Keep these documents ready." />
+            <SectionHeader title="Keep these documents ready." />
             <dl className={styles.bring}>
               {bring.map((b) => (
                 <div key={b.title} className={styles.bringRow}>
@@ -116,7 +115,7 @@ export default function JobSeekersPage() {
       <Section>
         <div className={styles.split}>
           <div className={styles.side}>
-            <SectionHeader label="Questions" title="Common questions." />
+            <SectionHeader title="Common questions." />
           </div>
           <div className={styles.main}>
             <Faq items={jobSeekerFaqs} />

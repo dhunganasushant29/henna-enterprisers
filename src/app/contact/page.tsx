@@ -89,7 +89,7 @@ export default function ContactPage() {
       </Section>
 
       <Section tone="white" bordered>
-        <SectionHeader label="Find us" title="Visit us in Nepal, the Gulf or India." />
+        <SectionHeader title="Visit us in Nepal, the Gulf or India." />
         <div className={styles.map}>
           <MapEmbed />
         </div>

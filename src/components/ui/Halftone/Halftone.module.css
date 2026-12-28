@@ -3,6 +3,8 @@
   Dots fade out from one corner, so it reads as print, not as a UI pattern.
 */
 .halftone {
+  /* Switched off site-wide for the plain look; delete this line to bring the dots back */
+  display: none;
   position: absolute;
   pointer-events: none;
   background-image: radial-gradient(var(--dot) 1.15px, transparent 1.6px);
@@ -12,7 +14,7 @@
   --dot: rgb(200 32 43 / 0.55);
 }
 .ink {
-  --dot: rgb(21 24 31 / 0.22);
+  --dot: rgb(17 17 20 / 0.22);
 }
 .light {
   --dot: rgb(255 255 255 / 0.28);

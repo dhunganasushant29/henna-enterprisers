@@ -5,7 +5,7 @@
 .footer {
   position: relative;
   overflow: hidden;
-  background: #0e1116;
+  background: var(--color-raised);
   color: rgb(255 255 255 / 0.66);
   font-size: 0.9375rem;
   /* leave room for the floating call / WhatsApp buttons (a bar on phones) */
@@ -59,7 +59,7 @@
 .tagline {
   max-width: 24rem;
   margin-top: 2rem;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(1.6rem, 2.6vw, 2.15rem);
   line-height: 1.15;
   letter-spacing: -0.01em;
@@ -145,7 +145,7 @@
 .lineValue {
   grid-area: value;
   margin-top: 0.3rem;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(1.4rem, 3vw, 2.35rem);
   line-height: 1.15;
   letter-spacing: -0.01em;
@@ -270,7 +270,7 @@
   min-width: 0;
 }
 .city {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.2rem;
   line-height: 1.2;
   color: white;

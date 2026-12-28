@@ -14,7 +14,7 @@
   padding-bottom: 0.125rem;
 }
 .arrow {
-  color: var(--color-brand);
+  color: var(--color-accent);
   transition: transform 0.3s;
 }
 .link:hover .arrow {

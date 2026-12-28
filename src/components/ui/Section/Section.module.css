@@ -9,17 +9,19 @@
   border-top: 1px solid var(--color-line);
 }
 
-/* Tones */
+/* Tones: flat colours; only the black one is a rounded band */
 .paper {
 }
 .white {
-  background: white;
+  background: var(--color-surface);
 }
 .sand {
-  background: var(--color-paper-2);
+  border-top: 1px solid var(--color-line);
 }
 .ink {
-  background: var(--color-ink);
+  margin: var(--panel-gap);
+  border-radius: var(--radius-panel);
+  background: var(--color-raised);
   color: white;
 }
 
@@ -42,7 +44,7 @@
 }
 @media (min-width: 768px) {
   .default {
-    padding-block: 7rem;
+    padding-block: 7.5rem;
   }
   .compact {
     padding-block: 5rem;

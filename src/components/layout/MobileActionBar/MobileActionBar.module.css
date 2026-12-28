@@ -79,7 +79,7 @@
   gap: 0.5rem;
   padding: 0.55rem 0.95rem;
   border-radius: 999px;
-  background: white;
+  background: var(--color-surface);
   box-shadow: 0 10px 24px -10px rgb(15 17 22 / 0.45);
   font-size: 0.9375rem;
   font-weight: 600;
@@ -93,7 +93,7 @@
   right: -5px;
   width: 10px;
   height: 10px;
-  background: white;
+  background: var(--color-surface);
   transform: translateY(-50%) rotate(45deg);
   border-radius: 2px;
 }
@@ -150,7 +150,7 @@
   padding: 0.5rem 0.75rem max(0.5rem, env(safe-area-inset-bottom));
   border-top: 1px solid rgb(255 255 255 / 0.08);
   /* Solid, no backdrop blur: cheaper to keep on screen while the page scrolls */
-  background: rgb(21 24 31 / 0.98);
+  background: rgb(17 17 20 / 0.98);
   visibility: hidden;
   transform: translateY(110%);
   transition:

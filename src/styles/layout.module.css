@@ -10,8 +10,15 @@
     padding-inline: 2.5rem;
   }
 }
-/* Skip rendering work for off-screen sections until they are near the viewport */
+/*
+  Was content-visibility: auto. Its placeholder height never matched the real section, so the page
+  jumped while scrolling; kept as an empty hook for the sections that compose it.
+*/
 .deferRender {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 900px;
+}
+/* Rounded band inset from the page edges (dark bands compose this) */
+.panel {
+  margin: var(--panel-gap);
+  overflow: clip;
+  border-radius: var(--radius-panel);
 }

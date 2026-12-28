@@ -13,8 +13,8 @@
   border-top: 1px solid var(--color-line);
 }
 .number {
-  font-family: var(--font-serif);
-  color: var(--color-brand);
+  font-family: var(--font-display);
+  color: var(--color-accent);
 }
 .title {
   margin-top: 0.5rem;

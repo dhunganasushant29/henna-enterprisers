@@ -34,10 +34,10 @@ src/
     ui/                   Small building blocks: ButtonLink Label Section SectionHeader TextLink Halftone Stars Photo
                           CountUp JsonLd WhatsAppIcon, and shadcn-style Radix primitives: Sheet, Tooltip
     layout/               Site chrome: Header (+ MobileMenu), Footer (+ OfficeTime), Logo, MobileActionBar,
-                          BackToTop, PageTransition
+                          PageTransition
     sections/             Blocks reused across pages: PageHero HeroCard BoardingPass CtaBand ContactForm Faq FactsRow
-                          Globe RouteMap LogoMarquee MapEmbed OfficeList ProcessJourney ProcessSteps ServiceIndex ...
-    home/                 Home-only sections: HomeHero AudienceSplit ServiceExplorer StartJourney MdMessage
+                          Globe RouteMap LogoMarquee MapEmbed OfficeList ProcessSteps ServiceIndex ...
+    home/                 Home-only sections: HomeHero AudienceSplit ServiceExplorer MdMessage
   data/                   Content, one file per topic + generated images.ts and map.ts
   lib/                    site.ts (business facts), seo.ts, image-loader.ts, cn.ts
   styles/                 Shared CSS modules for `composes`: text, layout, motion

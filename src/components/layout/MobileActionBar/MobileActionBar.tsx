@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Phone } from "lucide-react";
-import { Tooltip } from "@/components/ui/Tooltip";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { cn } from "@/lib/cn";
 import { site } from "@/lib/site";
@@ -16,8 +15,8 @@ const subscribeWide = (cb: () => void) => {
 };
 
 /**
- * Quick contact buttons. On phones, near the top of the page they are two small floating
- * buttons (call and WhatsApp) so they do not cover the hero; once the reader scrolls past
+ * Quick contact buttons. On phones, near the top of the page they are one small floating
+ * WhatsApp button so they do not cover the hero; once the reader scrolls past
  * the first screen they turn into a full-width bar. On wider screens the floating buttons
  * simply stay. One IntersectionObserver watches an invisible marker, so nothing runs while scrolling.
  */
@@ -46,20 +45,7 @@ export function MobileActionBar() {
 
       {/* Floating buttons: always on wide screens, on phones only before the reader scrolls */}
       <div className={cn(styles.floats, !showFloats && styles.away)} aria-hidden={!showFloats}>
-        <Tooltip label={`Call ${site.phone.display}`}>
-          <a
-            href={site.phone.href}
-            className={cn(styles.fab, styles.fabCall)}
-            aria-label={`Call us on ${site.phone.display}`}
-            tabIndex={showFloats ? 0 : -1}
-          >
-            <Phone size={22} aria-hidden />
-          </a>
-        </Tooltip>
         <div className={styles.fabRow}>
-          <span aria-hidden className={styles.pill}>
-            <span className={styles.pillDot} /> WhatsApp
-          </span>
           <a
             href={site.mobile.whatsapp}
             target="_blank"

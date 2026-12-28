@@ -3,8 +3,8 @@
   overflow: hidden;
   border: 1px solid var(--color-line);
   border-radius: 1.25rem;
-  background: white;
-  box-shadow: 0 30px 60px -40px rgb(21 24 31 / 0.35);
+  background: var(--color-surface);
+  box-shadow: 0 30px 60px -40px rgb(0 0 0 / 0.35);
 }
 .body {
   display: grid;
@@ -80,13 +80,13 @@
 }
 .choice input:checked + span {
   border-color: var(--color-ink);
-  background: var(--color-ink);
+  background: var(--color-raised);
   color: white;
 }
 .choice input:checked + span::before {
   border-color: white;
   box-shadow:
-    inset 0 0 0 3px var(--color-ink),
+    inset 0 0 0 3px var(--color-raised),
     inset 0 0 0 10px white;
 }
 .choice input:focus-visible + span {
@@ -136,7 +136,7 @@
   transition: color 0.2s;
 }
 .control:focus-within .icon {
-  color: var(--color-brand);
+  color: var(--color-accent);
 }
 .status {
   position: absolute;
@@ -151,7 +151,7 @@
   color: #059669;
 }
 .bad {
-  color: var(--color-brand);
+  color: var(--color-accent);
 }
 
 .input {
@@ -177,12 +177,12 @@
 .input:focus {
   outline: none;
   border-color: var(--color-brand);
-  background: white;
+  background: var(--color-surface);
   box-shadow: 0 0 0 4px rgb(200 32 43 / 0.1);
 }
 .input[aria-invalid="true"] {
   border-color: var(--color-brand);
-  background: #fffafa;
+  background: rgb(200 32 43 / 0.1);
 }
 .valid {
   border-color: rgb(5 150 105 / 0.45);
@@ -239,7 +239,7 @@ textarea.input {
   box-shadow: inset 0 0 0 1px var(--color-line);
 }
 .extra .input {
-  background-color: white; /* colour only, so the select keeps its arrow image */
+  background-color: var(--color-surface); /* colour only, so the select keeps its arrow image */
 }
 @media (prefers-reduced-motion: no-preference) {
   .extra {
@@ -299,10 +299,10 @@ textarea.input {
   left: 0.3rem;
   width: calc(50% - 0.3rem);
   border-radius: 9999px;
-  background: white;
+  background: var(--color-surface);
   box-shadow:
-    0 1px 2px rgb(21 24 31 / 0.08),
-    0 6px 14px -8px rgb(21 24 31 / 0.35);
+    0 1px 2px rgb(0 0 0 / 0.08),
+    0 6px 14px -8px rgb(0 0 0 / 0.35);
   transition: transform 0.45s var(--ease-out);
 }
 .track[data-channel="whatsapp"] .thumb {
@@ -336,7 +336,7 @@ textarea.input {
   color: var(--color-ink);
 }
 .option input[value="email"]:checked + span svg {
-  color: var(--color-brand);
+  color: var(--color-accent);
 }
 .option input[value="whatsapp"]:checked + span svg {
   color: #128c7e;
@@ -442,7 +442,7 @@ textarea.input {
   padding: 3.5rem 1.5rem;
   border: 1px solid var(--color-line);
   border-radius: 1.25rem;
-  background: white;
+  background: var(--color-surface);
   text-align: center;
 }
 .tick {
@@ -476,7 +476,7 @@ textarea.input {
   gap: 0.75rem;
 }
 .title {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.5rem;
 }
 @media (min-width: 768px) {
@@ -518,7 +518,7 @@ textarea.input {
 /* Thank-you screen */
 .doneTitle {
   margin-top: 0.5rem;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.875rem;
 }
 .doneText {
@@ -537,5 +537,5 @@ textarea.input {
   composes: underline from "@/styles/text.module.css";
   margin-top: 0.75rem;
   font-weight: 600;
-  color: var(--color-brand);
+  color: var(--color-accent);
 }

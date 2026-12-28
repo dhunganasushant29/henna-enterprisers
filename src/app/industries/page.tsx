@@ -81,7 +81,7 @@ export default function IndustriesPage() {
       </Section>
 
       <Section tone="white" bordered>
-        <SectionHeader label="Our clients" title="Hotels, builders, oil and steel companies." />
+        <SectionHeader title="Hotels, builders, oil and steel companies." />
         <div className={styles.marquee}>
           <div className={styles.fullBleed}>
             <LogoMarquee />

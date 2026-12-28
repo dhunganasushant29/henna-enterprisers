@@ -126,7 +126,6 @@ export default function AboutPage() {
         <div className={styles.why}>
           <div className={styles.whyHead}>
             <SectionHeader
-              label="Why choose us"
               title="How we work."
               intro="We know all of Nepal, and we know the jobs and companies abroad. That helps us find the right person for each job."
             />

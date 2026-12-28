@@ -1,7 +1,7 @@
-/* Mobile menu: dark sheet with big serif links that fade up one after another */
+/* Mobile menu: dark sheet with big links that fade up one after another */
 .sheet {
   padding: 1.25rem 1.5rem max(1.5rem, env(safe-area-inset-bottom));
-  background: radial-gradient(80% 50% at 100% 0%, rgb(200 32 43 / 0.22), transparent 70%), var(--color-ink);
+  background: radial-gradient(80% 50% at 100% 0%, rgb(200 32 43 / 0.22), transparent 70%), var(--color-raised);
 }
 .title {
   font-family: var(--font-sans);
@@ -29,7 +29,7 @@
   align-items: baseline;
   gap: 0.9rem;
   padding-block: 0.9rem;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.75rem;
   line-height: 1.2;
   color: white;

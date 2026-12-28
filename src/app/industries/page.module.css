@@ -5,14 +5,14 @@
   gap: 1px;
   overflow: hidden;
   border-radius: 0.6rem;
-  background: rgb(21 24 31 / 0.1);
+  background: rgb(17 17 20 / 0.1);
 }
 .stat {
   padding: 0.85rem;
-  background: white;
+  background: var(--color-surface);
 }
 .statValue {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.75rem;
   line-height: 1.2;
   color: var(--color-ink);
@@ -34,7 +34,7 @@
   composes: underline from "@/styles/text.module.css";
 }
 .askArrow {
-  color: var(--color-brand);
+  color: var(--color-accent);
   transition: transform 0.2s;
 }
 .ask:hover .askArrow {
@@ -53,9 +53,9 @@
   border-bottom: 1px solid var(--color-line);
 }
 .num {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.125rem;
-  color: var(--color-brand);
+  color: var(--color-accent);
 }
 .name {
   composes: h3 from "@/styles/text.module.css";
@@ -69,9 +69,9 @@
   padding: 0.25rem 0.75rem;
   border: 1px solid var(--color-line);
   border-radius: 3px;
-  background: white;
+  background: var(--color-surface);
   font-size: 0.9375rem;
-  color: rgb(21 24 31 / 0.8);
+  color: rgb(17 17 20 / 0.8);
 }
 .more {
   composes: reveal from "@/styles/motion.module.css";

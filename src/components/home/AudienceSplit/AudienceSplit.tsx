@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight, BadgeCheck, Building2, Check } from "lucide-react";
-import { Label, Photo } from "@/components/ui";
+import { Photo } from "@/components/ui";
 import { industries } from "@/data";
 import type { ImageName } from "@/data/images";
 import { site } from "@/lib/site";
@@ -49,8 +49,6 @@ const doors: Door[] = [
   },
 ];
 
-const ringText = `Henna Enterprises · Kathmandu · ${site.yearsExperience}+ years · `;
-
 /**
  * "Choose your path": two immersive photo doors, employers and job seekers, joined by a
  * round "or" badge with a slowly turning ring of text. Each whole card is one link.
@@ -60,7 +58,6 @@ export function AudienceSplit() {
     <section className={styles.section} aria-labelledby="who-we-help">
       <div className={styles.inner}>
         <header className={styles.head}>
-          <Label>Who we help</Label>
           <h2 id="who-we-help" className={styles.heading}>
             Are you hiring, or <em>looking for work?</em>
           </h2>
@@ -109,21 +106,6 @@ export function AudienceSplit() {
               </div>
             </article>
           ))}
-
-          {/* Where the two doors meet */}
-          <div aria-hidden className={styles.or}>
-            <svg viewBox="0 0 120 120" className={styles.ring}>
-              <defs>
-                <path id="or-ring" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" />
-              </defs>
-              <text>
-                <textPath href="#or-ring" textLength="289">
-                  {ringText}
-                </textPath>
-              </text>
-            </svg>
-            <span className={styles.orWord}>or</span>
-          </div>
         </div>
       </div>
     </section>

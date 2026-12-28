@@ -23,7 +23,6 @@
 }
 .title {
   composes: h2 from "@/styles/text.module.css";
-  margin-top: 1rem;
   color: var(--color-ink);
 }
 .titleDark {

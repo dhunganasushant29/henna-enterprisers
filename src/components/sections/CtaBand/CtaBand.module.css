@@ -1,13 +1,14 @@
 .band {
+  composes: panel from "@/styles/layout.module.css";
   composes: deferRender from "@/styles/layout.module.css";
   position: relative;
   overflow: hidden;
-  background: var(--color-ink);
+  background: var(--color-raised);
   color: white;
 }
 .title em {
-  font-style: italic;
-  color: #ff8a8f;
+  font-style: normal;
+  color: var(--color-on-dark-accent);
 }
 
 .dots {

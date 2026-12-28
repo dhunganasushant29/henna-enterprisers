@@ -1,19 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Newsreader, Public_Sans } from "next/font/google";
-import { BackToTop, Footer, Header, MobileActionBar, PageTransition, ScrollReveal } from "@/components/layout";
+import { Poppins } from "next/font/google";
+import { Footer, Header, MobileActionBar, PageTransition, ScrollReveal } from "@/components/layout";
 import { JsonLd } from "@/components/ui";
 import { organizationLd, websiteLd } from "@/lib/seo";
 import { absoluteUrl, site } from "@/lib/site";
 import styles from "./layout.module.css";
 
-const serif = Newsreader({
-  subsets: ["latin"],
-  variable: "--font-serif-face",
-  display: "swap",
-  style: ["normal", "italic"],
-  axes: ["opsz"],
-});
-const sans = Public_Sans({ subsets: ["latin"], variable: "--font-body", display: "swap" });
+// Poppins has no variable file, so list the weights the styles use.
+const sans = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-body", display: "swap" });
 
 export const metadata: Metadata = {
   // Origin only: Next adds the sub-folder (basePath) to file-based images itself.
@@ -53,7 +47,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#fbfaf7",
+  themeColor: "#ffffff",
   colorScheme: "light",
   width: "device-width",
   initialScale: 1,
@@ -61,7 +55,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth" className={`${styles.root} ${serif.variable} ${sans.variable}`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${styles.root} ${sans.variable}`}>
       <body>
         <a href="#main" className={styles.skipLink}>
           Skip to content
@@ -75,7 +69,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         </main>
         <Footer />
         <MobileActionBar />
-        <BackToTop />
         <ScrollReveal />
         <JsonLd data={[organizationLd, websiteLd]} />
       </body>

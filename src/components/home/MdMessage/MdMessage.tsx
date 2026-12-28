@@ -15,7 +15,7 @@ export function MdMessage() {
           <MdPortrait className={styles.portrait} />
 
           <div className={styles.text}>
-            <Label dark>A word from our Managing Director</Label>
+            <Label>A word from our Managing Director</Label>
             <span aria-hidden className={styles.mark}>
               &ldquo;
             </span>

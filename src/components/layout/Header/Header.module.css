@@ -1,17 +1,17 @@
 .utility {
-  background: var(--color-ink);
+  background: var(--color-raised);
   color: rgb(255 255 255 / 0.72);
   font-size: 0.8125rem;
   display: none;
 }
 .bar {
-  border-bottom: 1px solid var(--color-line);
+  border-bottom: 1px solid transparent;
   /* Solid rather than blurred glass: a blur behind a sticky bar is redrawn every scroll frame */
-  background: rgb(251 250 247 / 0.98);
-  transition: box-shadow 0.3s;
+  background: rgb(255 255 255 / 0.98);
+  transition: border-color 0.3s;
 }
 .scrolled {
-  box-shadow: 0 10px 30px -24px rgb(21 24 31 / 0.4);
+  border-bottom-color: var(--color-line);
 }
 
 .link {
@@ -19,32 +19,25 @@
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;
-  height: 4.5rem;
-  padding-inline: 0.875rem;
+  height: 2.5rem;
+  padding-inline: 0.95rem;
+  border-radius: 9999px;
   font-size: 0.9375rem;
   font-weight: 500;
   color: var(--color-muted);
-  transition: color 0.2s;
+  transition:
+    color 0.2s,
+    background-color 0.2s;
 }
 .link:hover,
 .link[aria-current="page"],
 .item:focus-within > .link {
   color: var(--color-ink);
 }
-/* Active page: a short brand rule on the header's bottom edge */
-.link::after {
-  content: "";
-  position: absolute;
-  left: 0.875rem;
-  right: 0.875rem;
-  bottom: -1px;
-  height: 2px;
-  background: var(--color-brand);
-  transform: scaleX(0);
-  transition: transform 0.35s var(--ease-out);
-}
-.link[aria-current="page"]::after {
-  transform: scaleX(1);
+/* Active page: a lighter pill inside the nav pill */
+.link[aria-current="page"] {
+  background: var(--color-surface);
+  box-shadow: 0 1px 2px rgb(17 17 20 / 0.12);
 }
 
 /* Services dropdown: opens on hover or keyboard focus, no JavaScript */
@@ -62,13 +55,13 @@
 }
 .panel {
   position: absolute;
-  top: 100%;
+  top: calc(100% + 0.75rem);
   left: -1rem;
   width: 30rem;
   padding: 0.5rem;
   border: 1px solid var(--color-line);
-  border-radius: var(--radius-md);
-  background: white;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
   box-shadow: var(--shadow-soft);
   opacity: 0;
   visibility: hidden;
@@ -77,6 +70,12 @@
     opacity 0.2s,
     transform 0.25s var(--ease-out),
     visibility 0.2s;
+}
+/* Bridges the gap between the link and the panel, so the pointer can cross it */
+.panel::before {
+  content: "";
+  position: absolute;
+  inset: -0.8rem 0 100%;
 }
 .item:hover .panel,
 .item:focus-within .panel {
@@ -103,13 +102,13 @@
 }
 .panelLink:hover,
 .panelLink:focus-visible {
-  background: var(--color-paper);
+  background: var(--color-paper-2);
 }
 .panelNum {
   grid-row: span 2;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 0.9375rem;
-  color: var(--color-brand);
+  color: var(--color-accent);
 }
 
 /* ---- Structure ------------------------------------------------------ */
@@ -164,9 +163,14 @@
     display: block;
   }
 }
+/* All the links sit in one soft grey pill */
 .navList {
   display: flex;
   align-items: center;
+  gap: 0.125rem;
+  padding: 0.25rem;
+  border-radius: 9999px;
+  background: var(--color-paper-2);
 }
 .panelTitle {
   font-size: 0.9375rem;
@@ -188,14 +192,17 @@
   align-items: center;
   padding-inline: 1.5rem;
   border-radius: 9999px;
-  background: var(--color-ink);
+  background: var(--color-raised);
   font-size: 0.9375rem;
   font-weight: 600;
   color: white;
-  transition: background-color 0.25s;
+  transition:
+    background-color 0.25s,
+    color 0.25s;
 }
 .contact:hover {
   background: var(--color-brand);
+  color: white;
 }
 @media (min-width: 640px) {
   .contact {

@@ -4,7 +4,6 @@
   border-bottom: 1px solid var(--color-line);
 }
 .title em {
-  font-style: italic;
   color: var(--color-brand);
 }
 .crumbs {
@@ -82,8 +81,9 @@
 
 /* ---- Full-width background photo ---------------------------------- */
 .withImage {
-  border-bottom: 0;
-  background: var(--color-ink);
+  margin: var(--panel-gap);
+  border-radius: var(--radius-panel);
+  background: var(--color-raised);
   color: white;
 }
 .bg {

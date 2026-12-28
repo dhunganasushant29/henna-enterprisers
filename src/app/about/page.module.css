@@ -9,7 +9,7 @@
   justify-content: space-between;
   gap: 1rem;
   padding-bottom: 0.7rem;
-  border-bottom: 1px solid rgb(21 24 31 / 0.08);
+  border-bottom: 1px solid rgb(17 17 20 / 0.08);
 }
 .heroFacts > div:last-child {
   padding-bottom: 0;
@@ -34,7 +34,7 @@
   gap: 1.25rem;
   font-size: 1.125rem;
   line-height: 1.65;
-  color: rgb(21 24 31 / 0.85);
+  color: rgb(17 17 20 / 0.85);
 }
 
 /* Our story */
@@ -61,7 +61,7 @@
   position: relative;
   overflow: hidden;
   border-radius: var(--radius-md);
-  background: var(--color-ink);
+  background: var(--color-raised);
 }
 .office {
   aspect-ratio: 4 / 5;
@@ -103,7 +103,7 @@
 .aim {
   composes: reveal from "@/styles/motion.module.css";
   padding-block: 2rem;
-  background: white;
+  background: var(--color-surface);
 }
 .aimText {
   composes: h3 from "@/styles/text.module.css";
@@ -120,9 +120,9 @@
 }
 .signature {
   margin-top: 2.5rem;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.5rem;
-  font-style: italic;
+  font-style: normal;
   text-align: center;
 }
 .messageProse {

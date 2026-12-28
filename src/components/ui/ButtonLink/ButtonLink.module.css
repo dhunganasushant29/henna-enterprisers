@@ -55,20 +55,17 @@
 .primary {
   background: var(--color-brand);
   color: white;
-  box-shadow: 0 10px 24px -12px rgb(200 32 43 / 0.75);
 }
 .primary .chip {
   background: rgb(255 255 255 / 0.18);
 }
 .primary:hover {
   background: var(--color-brand-600);
-  box-shadow: 0 16px 30px -14px rgb(200 32 43 / 0.85);
 }
 
 .dark {
-  background: var(--color-ink);
+  background: var(--color-raised);
   color: white;
-  box-shadow: 0 10px 24px -14px rgb(21 24 31 / 0.6);
 }
 .dark .chip {
   background: rgb(255 255 255 / 0.12);
@@ -90,7 +87,7 @@
   box-shadow: var(--shadow-soft);
 }
 .outline:hover .chip {
-  background: var(--color-ink);
+  background: var(--color-raised);
   color: white;
 }
 

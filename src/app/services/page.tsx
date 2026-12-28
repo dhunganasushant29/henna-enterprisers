@@ -69,14 +69,14 @@ export default function ServicesPage() {
       </PageHero>
 
       <Section defer={false}>
-        <SectionHeader label="Five services" title="Choose a service to read more." />
+        <SectionHeader title="Choose a service to read more." />
         <div className={styles.index}>
           <ServiceIndex />
         </div>
       </Section>
 
       <Section tone="white" bordered>
-        <SectionHeader label="Why one team" title="Easier for you, safer for your workers." />
+        <SectionHeader title="Easier for you, safer for your workers." />
         <ul className={styles.reasons}>
           {reasons.map((r, i) => (
             <li key={r.title} className={styles.reason}>

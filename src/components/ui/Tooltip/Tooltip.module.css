@@ -3,7 +3,7 @@
   z-index: 70;
   padding: 0.45rem 0.75rem;
   border-radius: 0.5rem;
-  background: white;
+  background: var(--color-surface);
   box-shadow:
     0 12px 28px -12px rgb(15 17 22 / 0.55),
     0 0 0 1px rgb(15 17 22 / 0.08);

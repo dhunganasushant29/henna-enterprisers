@@ -105,12 +105,12 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
       </Section>
 
       <Section tone="white" bordered>
-        <SectionHeader label="How it works" title={`${service.title}, step by step.`} />
+        <SectionHeader title={`${service.title}, step by step.`} />
         <ProcessSteps steps={service.steps} className={styles.steps} />
       </Section>
 
       <Section>
-        <SectionHeader label="More services" title="Other ways we can help." />
+        <SectionHeader title="Other ways we can help." />
         <div className={styles.more}>
           <ServiceIndex excludeSlug={slug} />
         </div>

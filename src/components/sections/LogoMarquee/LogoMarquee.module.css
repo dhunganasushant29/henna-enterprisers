@@ -95,7 +95,7 @@
 }
 .name {
   text-align: center;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.0625rem;
   line-height: 1.25;
   color: var(--color-muted);
